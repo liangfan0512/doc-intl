@@ -1,0 +1,56 @@
+# CRM User Manual Translation Pipeline Configuration
+# 翻译管线配置文件
+
+# LLM Engine Configuration
+# Supported engines: openai, anthropic, deepl, mock
+engine: mock
+
+openai:
+  model: gpt-4o
+  api_key_env: OPENAI_API_KEY  # reads from environment variable
+  temperature: 0.3
+  max_tokens: 4096
+
+anthropic:
+  model: claude-sonnet-4-20250514
+  api_key_env: ANTHROPIC_API_KEY
+  temperature: 0.3
+  max_tokens: 4096
+
+deepl:
+  api_key_env: DEEPL_API_KEY
+  formality: default
+
+mock:
+  # Mock engine returns a simulated translation for pipeline testing
+  enabled: true
+
+# Terminology Database
+terminology:
+  glossary_path: terminology/crm-glossary.json
+
+# Style Rules (extracted from Microsoft Writing Style Guide)
+style:
+  rules_path: scripts/prompts/style-rules.md
+
+# Translation Settings
+translation:
+  source_lang: zh
+  target_lang: en
+  preserve_frontmatter: true
+  preserve_markdown_structure: true
+
+# Content Risk Classification
+risk_levels:
+  high:
+    - reference  # terminology-dense reference tables
+  medium:
+    - task       # operational steps
+    - concept    # conceptual explanations
+  low:
+    - tutorial   # guided learning content
+
+# Output Settings
+output:
+  base_dir: docs/en
+  # mirrors the zh directory structure

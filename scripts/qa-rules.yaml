@@ -1,0 +1,56 @@
+# QA Rules Configuration
+# Based on LISA QA Model: Critical=10, Major=5, Minor=1
+
+# Severity weights
+severity_weights:
+  critical: 10
+  major: 5
+  minor: 1
+
+# Pass/fail thresholds (error_rate = weighted_score / word_count)
+thresholds:
+  pass: 0.005        # ≤0.5% = pass
+  needs_fix: 0.01    # 0.5%-1.0% = needs fix
+  # >1.0% = fail
+
+# Chinese source checks
+chinese_checks:
+  sentence_length:
+    enabled: true
+    max_no_comma: 40      # characters without comma
+    max_with_comma: 100   # characters with comma
+    severity: minor
+
+  terminology_consistency:
+    enabled: true
+    severity: critical
+
+  pangu_spacing:
+    enabled: true
+    severity: minor
+
+  template_structure:
+    enabled: true
+    severity: major
+
+# English translation checks
+english_checks:
+  terminology_consistency:
+    enabled: true
+    severity: critical
+
+  untranslated_chinese:
+    enabled: true
+    severity: critical
+    # Exceptions: code blocks, brand names
+    exceptions:
+      - "ShareCRM"
+      - "CRM"
+
+  markdown_structure:
+    enabled: true
+    severity: major
+
+  number_date_format:
+    enabled: true
+    severity: minor

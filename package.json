@@ -1,0 +1,20 @@
+{
+  "name": "crm-user-manual-intl",
+  "version": "1.0.0",
+  "description": "CRM双语用户手册国际化项目 — AI驱动的结构化文档工厂",
+  "private": true,
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "lint:md": "markdownlint 'docs/**/*.md' --config .markdownlint.json",
+    "lint:templates": "markdownlint 'templates/**/*.md' --config .markdownlint.json"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3",
+    "markdownlint-cli": "^0.44.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

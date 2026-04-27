@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "name": "英文截图替换同步",
+  "description": "当英文截图文件被创建到 assets/screenshots/en/ 或 docs/en/ 目录时，自动将截图移动到规范路径，更新 screenshot-checklist 状态为 ✅ Done，更新英文文档中的图片引用，然后询问用户是否同步到 Baklib 知识库 6465。",
+  "version": "1",
+  "when": {
+    "type": "fileCreated",
+    "patterns": [
+      "assets/screenshots/en/**/*.png",
+      "assets/screenshots/en/**/*.jpg",
+      "assets/screenshots/en/**/*.jpeg",
+      "assets/screenshots/en/**/*.webp",
+      "docs/en/**/*.png",
+      "docs/en/**/*.jpg",
+      "docs/en/**/*.jpeg",
+      "docs/en/**/*.webp"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "一张新的英文截图文件被添加了。请执行以下步骤：\n\n**步骤 0：规范化截图路径**\n如果截图文件在 docs/en/ 目录下（而非 assets/screenshots/en/），需要先将其移动到规范路径：\n- 根据截图所在的 docs/en/{module}/ 子目录，将文件移动到 assets/screenshots/en/{module}/ 下\n- 例如：docs/en/getting-started/search-box.png → assets/screenshots/en/getting-started/search-box.png\n- 使用 smartRelocate 工具移动文件\n- 如果 assets/screenshots/en/{module}/ 目录不存在，先创建它\n\n**步骤 1：识别截图对应的文档**\n根据截图文件名和所在子目录（如 getting-started/、sales/、service/field-service/），找到对应的英文文档（docs/en/{module}/）和 screenshot-checklist 文件。\n\n**步骤 2：更新 screenshot-checklist**\n在对应的 screenshot-checklist-*.md 文件中，找到与该截图匹配的行（根据文件名中的关键词匹配 Section 或 Required 列），将状态从 ⬜ Pending 改为 ✅ Done。\n\n**步骤 3：更新英文文档中的图片引用**\n在对应的英文 .md 文件中，找到带有 `<!-- TODO: Replace with English UI screenshot -->` 注释的图片引用，将中文 CDN URL 替换为规范化后的本地截图路径（如 `../../assets/screenshots/en/{module}/{filename}`），并移除 TODO 注释。\n\n**步骤 4：更新 _images JSON**\n在对应的 docs/zh/{module}/_images_*.json 文件中，将该图片的 en_replacement_status 从 \"pending\" 改为 \"done\"，并添加 en_local_path 字段。\n\n**步骤 5：询问用户是否同步到 Baklib**\n完成上述更新后，告诉用户截图已替换成功（显示：原路径→规范路径、更新了哪个文档、checklist 状态变化），然后询问：\"是否要将更新后的英文文档同步到 Baklib 知识库 6465？\" 只有用户确认后才执行 Baklib 同步（上传截图到 DAM，更新文章内容）。绝不自动同步。"
+  }
+}

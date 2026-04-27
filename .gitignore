@@ -1,0 +1,81 @@
+# ============================================
+# doc-intl: CRM 文档国际化技能
+# ============================================
+
+# --- Node / VitePress ---
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- IDE ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Kiro（只保留 doc-intl 技能和 hook，排除其他通用技能）---
+.kiro/skills/brainstorm/
+.kiro/skills/deepresearch/
+.kiro/skills/execute/
+.kiro/skills/plan/
+.kiro/skills/skill-creator/
+.kiro/specs/
+.kiro/settings/
+
+# --- 项目过程产物（调研/PRD/计划，非技能运行必需）---
+deepresearch-*.md
+research-*.md
+user-manual-intl-prd-*.md
+user-manual-intl-plan-*.md
+baklib-service-management-tree.md
+
+# --- 运行时输出（QA 报告）---
+qa-report-*.json
+qa-en-*.json
+
+# --- 文档输出内容（由技能运行时生成，保留骨架但忽略具体文档）---
+# 保留 index.md 和 .gitkeep，忽略技能生成的具体文档
+docs/zh/getting-started/*.md
+docs/zh/sales/*.md
+docs/zh/service/**/*.md
+docs/en/getting-started/*.md
+docs/en/sales/*.md
+docs/en/service/**/*.md
+
+# 但保留 index 页面和目录骨架
+!docs/zh/index.md
+!docs/en/index.md
+!docs/index.md
+!docs/zh/getting-started/.gitkeep
+!docs/en/getting-started/.gitkeep
+!docs/zh/sales/.gitkeep
+!docs/en/sales/.gitkeep
+!docs/zh/service/.gitkeep
+!docs/en/service/.gitkeep
+
+# 图片清单和截图清单（运行时生成）
+docs/zh/**/_images_*.json
+docs/en/**/screenshot-checklist-*.md
+
+# 实际截图文件（运行时由用户添加）
+assets/screenshots/en/**/*.png
+assets/screenshots/en/**/*.jpg
+assets/screenshots/en/**/*.jpeg
+assets/screenshots/en/**/*.webp
+assets/screenshots/zh/**/*.png
+assets/screenshots/zh/**/*.jpg
+assets/screenshots/zh/**/*.jpeg
+assets/screenshots/zh/**/*.webp
+
+# 但保留 .gitkeep 维持目录结构
+!assets/screenshots/**/.gitkeep

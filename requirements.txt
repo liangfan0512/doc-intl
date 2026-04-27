@@ -1,0 +1,7 @@
+# CRM User Manual Internationalization - Python Dependencies
+# Used by: translation pipeline (scripts/translate.py), QA scripts (scripts/qa-check.py)
+
+openai==1.82.0
+anthropic==0.52.0
+pyyaml==6.0.2
+json5==0.12.0

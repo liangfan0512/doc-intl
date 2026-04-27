@@ -1,0 +1,1442 @@
+[
+  {
+    "en_term": "Lead",
+    "zh_term": "线索",
+    "tier": 1,
+    "definition": "An unqualified prospect that has shown initial interest in the company's products or services",
+    "context": "Used as a CRM object name in the Sales module",
+    "prohibited": ["潜在客户 (when referring to this specific CRM object)"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Contact",
+    "zh_term": "联系人",
+    "tier": 1,
+    "definition": "An individual person with whom a business communicates, typically associated with an Account",
+    "context": "Used as a CRM object name across Sales and Service modules",
+    "prohibited": ["联络人"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Account",
+    "zh_term": "客户",
+    "tier": 1,
+    "definition": "A company, organization, or individual that a business has a relationship with",
+    "context": "Used as a CRM object name; parent entity for Contacts and Opportunities",
+    "prohibited": ["账户 (when referring to a customer entity)", "公司 (when referring to this specific CRM object)"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Opportunity",
+    "zh_term": "商机",
+    "tier": 1,
+    "definition": "A qualified sales prospect with potential revenue, created when a Lead has been qualified",
+    "context": "Used as a CRM object name in the Sales module; moves through pipeline stages",
+    "prohibited": ["交易 (when referring to this specific CRM object)", "机会"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Dashboard",
+    "zh_term": "仪表盘",
+    "tier": 1,
+    "definition": "A visual display of key metrics and data summaries in chart or graph format",
+    "context": "Used as a CRM object name for analytics and reporting views",
+    "prohibited": ["看板 (when referring to this specific analytics view)"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Report",
+    "zh_term": "报表",
+    "tier": 1,
+    "definition": "A structured data output that presents CRM records in tabular or summary format",
+    "context": "Used as a CRM object name in the Analytics module",
+    "prohibited": ["报告 (when referring to this specific CRM feature)"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Workflow",
+    "zh_term": "工作流",
+    "tier": 1,
+    "definition": "An automated sequence of actions triggered by specified conditions in the CRM",
+    "context": "Used as a CRM object name in the Automation module",
+    "prohibited": ["流程 (when referring to this specific automation feature)"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Case",
+    "zh_term": "工单",
+    "tier": 1,
+    "definition": "A customer service issue, inquiry, complaint, or request tracked through resolution",
+    "context": "Used as a CRM object name in the Service module",
+    "prohibited": ["案例 (when referring to this specific CRM object)"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Campaign",
+    "zh_term": "营销活动",
+    "tier": 1,
+    "definition": "A planned marketing initiative designed to generate Leads or engage existing customers",
+    "context": "Used as a CRM object name in the Marketing module",
+    "prohibited": ["活动 (when referring to this specific marketing feature)"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Quote",
+    "zh_term": "报价",
+    "tier": 1,
+    "definition": "A formal document presenting product or service pricing to a prospective customer",
+    "context": "Used as a CRM object name in the Sales module",
+    "prohibited": ["报价单 (as standalone term for this CRM object)"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Order",
+    "zh_term": "订单",
+    "tier": 1,
+    "definition": "A confirmed request to purchase products or services from a customer",
+    "context": "Used as a CRM object name in the Sales module",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Product",
+    "zh_term": "产品",
+    "tier": 1,
+    "definition": "An item or service that a company sells, tracked in the CRM product catalog",
+    "context": "Used as a CRM object name in the Product Catalog",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Activity",
+    "zh_term": "活动",
+    "tier": 1,
+    "definition": "Any action performed in relation to a CRM record, such as a call, email, meeting, or task",
+    "context": "Used as a CRM object name for tracking customer interactions",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Note",
+    "zh_term": "备注",
+    "tier": 1,
+    "definition": "A free-text annotation attached to a CRM record for additional context",
+    "context": "Used as a CRM object name across all modules",
+    "prohibited": ["笔记"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Task",
+    "zh_term": "任务",
+    "tier": 1,
+    "definition": "A to-do item assigned to a user, often linked to a CRM record with a due date",
+    "context": "Used as a CRM object name in the Activity module",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Event",
+    "zh_term": "事件",
+    "tier": 1,
+    "definition": "A scheduled calendar item such as a meeting or appointment linked to a CRM record",
+    "context": "Used as a CRM object name in the Activity module",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Email",
+    "zh_term": "邮件",
+    "tier": 1,
+    "definition": "An electronic message sent to or received from a contact, logged in the CRM",
+    "context": "Used as a CRM object name in the Activity module",
+    "prohibited": ["电子邮件 (in UI labels)"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Call",
+    "zh_term": "通话",
+    "tier": 1,
+    "definition": "A phone call record logged against a CRM record with duration and notes",
+    "context": "Used as a CRM object name in the Activity module",
+    "prohibited": ["电话 (when referring to this specific activity type)"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Meeting",
+    "zh_term": "会议",
+    "tier": 1,
+    "definition": "A scheduled in-person or virtual meeting linked to CRM records",
+    "context": "Used as a CRM object name in the Activity module",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Approval",
+    "zh_term": "审批",
+    "tier": 1,
+    "definition": "A process requiring authorized personnel to review and approve a record or action",
+    "context": "Used as a CRM object name in the Automation module",
+    "prohibited": ["批准 (when referring to the approval process object)"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Role",
+    "zh_term": "角色",
+    "tier": 1,
+    "definition": "A named set of permissions that defines what a user can access and do in the CRM",
+    "context": "Used as a CRM object name in the Administration module",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Permission",
+    "zh_term": "权限",
+    "tier": 1,
+    "definition": "A specific access right that controls what actions a user can perform on CRM data",
+    "context": "Used as a CRM object name in the Administration module",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Custom Field",
+    "zh_term": "自定义字段",
+    "tier": 1,
+    "definition": "A user-created data field added to a CRM object to capture additional information",
+    "context": "Used in the Administration module for extending CRM data models",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Module",
+    "zh_term": "模块",
+    "tier": 1,
+    "definition": "A functional area of the CRM application, such as Sales, Service, or Marketing",
+    "context": "Used as a top-level navigation concept in the CRM",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "View",
+    "zh_term": "视图",
+    "tier": 1,
+    "definition": "A saved configuration of filters and columns that displays a subset of CRM records",
+    "context": "Used as a CRM object name for list and record display configurations",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Filter",
+    "zh_term": "筛选器",
+    "tier": 1,
+    "definition": "A condition or set of conditions used to narrow down displayed CRM records",
+    "context": "Used in list views and reports to refine data display",
+    "prohibited": ["过滤器"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Tag",
+    "zh_term": "标签",
+    "tier": 1,
+    "definition": "A keyword or label attached to a CRM record for categorization and quick retrieval",
+    "context": "Used across all CRM modules for record classification",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Import",
+    "zh_term": "导入",
+    "tier": 1,
+    "definition": "The process of bringing external data into the CRM from files or other systems",
+    "context": "Used as a CRM feature in the Data Management area",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Export",
+    "zh_term": "导出",
+    "tier": 1,
+    "definition": "The process of extracting CRM data to external files or systems",
+    "context": "Used as a CRM feature in the Data Management area",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Integration",
+    "zh_term": "集成",
+    "tier": 1,
+    "definition": "A connection between the CRM and an external application or service for data exchange",
+    "context": "Used in the Administration module for third-party connections",
+    "prohibited": ["整合"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Notification",
+    "zh_term": "通知",
+    "tier": 1,
+    "definition": "An alert or message sent to a user about CRM events, updates, or required actions",
+    "context": "Used across all CRM modules for user alerts",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Template",
+    "zh_term": "模板",
+    "tier": 1,
+    "definition": "A pre-defined format for emails, documents, or records that can be reused",
+    "context": "Used in Email, Document, and Workflow modules",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Attachment",
+    "zh_term": "附件",
+    "tier": 1,
+    "definition": "A file uploaded and linked to a CRM record for reference",
+    "context": "Used across all CRM modules for file management",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Comment",
+    "zh_term": "评论",
+    "tier": 1,
+    "definition": "A text entry added to a CRM record by a user for collaboration and discussion",
+    "context": "Used in record detail views for team communication",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Feed",
+    "zh_term": "动态",
+    "tier": 1,
+    "definition": "A chronological stream of updates, comments, and activities on a CRM record",
+    "context": "Used in record detail views for activity tracking",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Group",
+    "zh_term": "分组",
+    "tier": 1,
+    "definition": "A collection of users or records organized together for management purposes",
+    "context": "Used in Administration and list views for organizing data",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Territory",
+    "zh_term": "销售区域",
+    "tier": 1,
+    "definition": "A geographic or account-based division used to assign sales responsibilities",
+    "context": "Used in the Sales module for territory management",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Team",
+    "zh_term": "团队",
+    "tier": 1,
+    "definition": "A group of users who collaborate on shared CRM records and goals",
+    "context": "Used in Administration for user organization",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Organization",
+    "zh_term": "组织",
+    "tier": 1,
+    "definition": "The top-level entity representing the company using the CRM system",
+    "context": "Used in Administration for system-wide settings",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Department",
+    "zh_term": "部门",
+    "tier": 1,
+    "definition": "A subdivision of the organization used for user grouping and access control",
+    "context": "Used in Administration for organizational structure",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Pipeline",
+    "zh_term": "销售管道",
+    "tier": 2,
+    "definition": "A visual representation of the sales process showing all active Opportunities organized by stage",
+    "context": "Used in the Sales module for deal tracking and forecasting",
+    "prohibited": ["管线"],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Sales Funnel",
+    "zh_term": "销售漏斗",
+    "tier": 2,
+    "definition": "A visualization of the conversion process from leads to customers, wider at top and narrower at bottom",
+    "context": "Used in analytics and reporting for conversion analysis",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Pipeline Stage",
+    "zh_term": "销售阶段",
+    "tier": 2,
+    "definition": "A defined step in the sales process such as Prospecting, Qualification, Proposal, or Negotiation",
+    "context": "Used in Pipeline views to categorize Opportunity progress",
+    "prohibited": ["管道阶段"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Lead Qualification",
+    "zh_term": "线索鉴定",
+    "tier": 2,
+    "definition": "The process of evaluating whether a lead meets criteria to become an opportunity",
+    "context": "Used in the Sales module during lead management workflow",
+    "prohibited": ["线索资格审查 (in UI context)"],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Lead Conversion",
+    "zh_term": "线索转化",
+    "tier": 2,
+    "definition": "The process of converting a qualified lead into a contact, account, and opportunity",
+    "context": "Used in the Sales module as a key workflow action",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Lead Scoring",
+    "zh_term": "线索评分",
+    "tier": 2,
+    "definition": "Assigning numerical values to leads based on their likelihood to convert into opportunities",
+    "context": "Used in the Sales module for lead prioritization",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Lead Source",
+    "zh_term": "线索来源",
+    "tier": 2,
+    "definition": "The origin channel of a lead, such as web form, trade show, referral, or advertisement",
+    "context": "Used as a field on the Lead object in the Sales module",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Win Rate",
+    "zh_term": "赢单率",
+    "tier": 2,
+    "definition": "The percentage of opportunities that result in successfully closed deals",
+    "context": "Used in sales analytics and performance reporting",
+    "prohibited": ["成交率 (in formal reporting context)"],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Close Date",
+    "zh_term": "预计成交日期",
+    "tier": 2,
+    "definition": "The expected date when an opportunity will be won or lost",
+    "context": "Used as a field on the Opportunity object",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Deal Size",
+    "zh_term": "交易金额",
+    "tier": 2,
+    "definition": "The monetary value associated with an opportunity or deal",
+    "context": "Used as a field on the Opportunity object for revenue tracking",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Forecast",
+    "zh_term": "销售预测",
+    "tier": 2,
+    "definition": "A prediction of future sales revenue based on pipeline data and historical trends",
+    "context": "Used in the Sales module for revenue planning",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Quota",
+    "zh_term": "销售配额",
+    "tier": 2,
+    "definition": "Sales targets set for individual representatives or teams over a specific period",
+    "context": "Used in the Sales module for performance management",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Sales Cycle",
+    "zh_term": "销售周期",
+    "tier": 2,
+    "definition": "The complete process from initial contact with a prospect to deal closure",
+    "context": "Used in sales analytics for measuring process efficiency",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Closed Won",
+    "zh_term": "赢单",
+    "tier": 2,
+    "definition": "An opportunity status indicating the deal has been successfully completed",
+    "context": "Used as a Pipeline Stage value on the Opportunity object",
+    "prohibited": ["成交 (when referring to this specific stage name)"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Closed Lost",
+    "zh_term": "丢单",
+    "tier": 2,
+    "definition": "An opportunity status indicating the deal was lost to a competitor or abandoned",
+    "context": "Used as a Pipeline Stage value on the Opportunity object",
+    "prohibited": ["输单"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Upsell",
+    "zh_term": "追加销售",
+    "tier": 2,
+    "definition": "Selling a higher-value product or upgraded service to an existing customer",
+    "context": "Used in the Sales module for revenue growth strategies",
+    "prohibited": ["向上销售 (in UI context)"],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Cross-sell",
+    "zh_term": "交叉销售",
+    "tier": 2,
+    "definition": "Selling complementary products or services to an existing customer",
+    "context": "Used in the Sales module for revenue growth strategies",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Renewal",
+    "zh_term": "续约",
+    "tier": 2,
+    "definition": "Extending an existing contract or subscription for an additional term",
+    "context": "Used in the Sales module for subscription and contract management",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Churn",
+    "zh_term": "客户流失",
+    "tier": 2,
+    "definition": "The loss of customers who stop using the product or service over a given period",
+    "context": "Used in analytics for customer retention measurement",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Customer Lifetime Value",
+    "zh_term": "客户生命周期价值",
+    "tier": 2,
+    "definition": "The total revenue expected from a customer over the entire duration of the business relationship",
+    "context": "Used in analytics for customer value assessment",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Prospecting",
+    "zh_term": "潜在客户开发",
+    "tier": 2,
+    "definition": "The process of identifying and reaching out to potential customers",
+    "context": "Used as a Pipeline Stage name in the Sales module",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Needs Analysis",
+    "zh_term": "需求分析",
+    "tier": 2,
+    "definition": "The process of deep-diving into a prospect's specific requirements and pain points",
+    "context": "Used as a Pipeline Stage name in the Sales module",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Value Proposition",
+    "zh_term": "价值主张",
+    "tier": 2,
+    "definition": "A statement presenting how the product or service addresses the prospect's needs",
+    "context": "Used as a Pipeline Stage name in the Sales module",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Negotiation",
+    "zh_term": "谈判",
+    "tier": 2,
+    "definition": "The process of discussing terms, pricing adjustments, and contract details with a prospect",
+    "context": "Used as a Pipeline Stage name in the Sales module",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Follow-up",
+    "zh_term": "跟进",
+    "tier": 2,
+    "definition": "A subsequent action taken to maintain contact with a prospect or customer after initial interaction",
+    "context": "Used in the Sales module for activity tracking",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Visit",
+    "zh_term": "拜访",
+    "tier": 2,
+    "definition": "An in-person meeting with a prospect or customer at their location",
+    "context": "Used in the Activity module as a visit record type",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Contract",
+    "zh_term": "合同",
+    "tier": 2,
+    "definition": "A formal agreement between the company and a customer defining terms of service or purchase",
+    "context": "Used as a CRM object in the Sales module",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "SLA",
+    "zh_term": "服务级别协议",
+    "tier": 2,
+    "definition": "A service level agreement defining the expected response and resolution times for customer issues",
+    "context": "Used in the Service module for case management",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Knowledge Base",
+    "zh_term": "知识库",
+    "tier": 2,
+    "definition": "A centralized repository of articles and solutions for customer self-service and agent reference",
+    "context": "Used in the Service module for support content management",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Ticket Priority",
+    "zh_term": "工单优先级",
+    "tier": 2,
+    "definition": "The urgency level assigned to a service case, such as Low, Medium, High, or Critical",
+    "context": "Used as a field on the Case object in the Service module",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Ticket Status",
+    "zh_term": "工单状态",
+    "tier": 2,
+    "definition": "The current state of a service case, such as Open, In Progress, Pending, or Resolved",
+    "context": "Used as a field on the Case object in the Service module",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Resolution Time",
+    "zh_term": "解决时间",
+    "tier": 2,
+    "definition": "The total time taken from case creation to resolution",
+    "context": "Used in the Service module for SLA tracking and performance metrics",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "First Response Time",
+    "zh_term": "首次响应时间",
+    "tier": 2,
+    "definition": "The time elapsed between case creation and the first agent response",
+    "context": "Used in the Service module for SLA tracking and performance metrics",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Customer Satisfaction",
+    "zh_term": "客户满意度",
+    "tier": 2,
+    "definition": "A metric measuring how satisfied customers are with the service they received",
+    "context": "Used in the Service module for quality measurement, often via CSAT surveys",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Net Promoter Score",
+    "zh_term": "净推荐值",
+    "tier": 2,
+    "definition": "A metric measuring customer loyalty based on likelihood to recommend the product or service",
+    "context": "Used in analytics for customer satisfaction benchmarking",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Escalation",
+    "zh_term": "升级",
+    "tier": 2,
+    "definition": "The process of transferring a case to a higher-level support tier or manager for resolution",
+    "context": "Used in the Service module for case management workflow",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Assignment Rule",
+    "zh_term": "分配规则",
+    "tier": 2,
+    "definition": "An automated rule that assigns incoming records to specific users or teams based on criteria",
+    "context": "Used in the Automation module for lead and case routing",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Auto-response",
+    "zh_term": "自动回复",
+    "tier": 2,
+    "definition": "An automated reply sent to customers when they submit a case or inquiry",
+    "context": "Used in the Service module for automated customer communication",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Canned Response",
+    "zh_term": "预设回复",
+    "tier": 2,
+    "definition": "A pre-written response template that agents can quickly insert when replying to cases",
+    "context": "Used in the Service module for efficient case handling",
+    "prohibited": ["罐头回复"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Merge",
+    "zh_term": "合并",
+    "tier": 2,
+    "definition": "The process of combining two or more duplicate CRM records into a single record",
+    "context": "Used in data management for deduplication",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Duplicate Detection",
+    "zh_term": "重复检测",
+    "tier": 2,
+    "definition": "An automated process that identifies potentially duplicate records in the CRM",
+    "context": "Used in data management for maintaining data quality",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Bulk Operation",
+    "zh_term": "批量操作",
+    "tier": 2,
+    "definition": "An action performed on multiple CRM records simultaneously, such as bulk update or delete",
+    "context": "Used across all modules for efficient data management",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Data Migration",
+    "zh_term": "数据迁移",
+    "tier": 2,
+    "definition": "The process of transferring data from one system to the CRM or between CRM environments",
+    "context": "Used in Administration for system setup and upgrades",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Conversion Rate",
+    "zh_term": "转化率",
+    "tier": 2,
+    "definition": "The percentage of leads or prospects that progress to the next stage or become customers",
+    "context": "Used in sales and marketing analytics for performance measurement",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Customer Profile",
+    "zh_term": "客户画像",
+    "tier": 2,
+    "definition": "A comprehensive view of a customer's attributes, behaviors, and interaction history",
+    "context": "Used in analytics for customer understanding and segmentation",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Segmentation",
+    "zh_term": "市场细分",
+    "tier": 2,
+    "definition": "The process of dividing customers or prospects into groups based on shared characteristics",
+    "context": "Used in marketing and analytics for targeted campaigns",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Customer Acquisition Cost",
+    "zh_term": "获客成本",
+    "tier": 2,
+    "definition": "The total cost of acquiring a new customer, including marketing and sales expenses",
+    "context": "Used in analytics for ROI measurement",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Revenue",
+    "zh_term": "收入",
+    "tier": 2,
+    "definition": "The total income generated from sales of products or services",
+    "context": "Used in sales analytics and forecasting",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Margin",
+    "zh_term": "利润率",
+    "tier": 2,
+    "definition": "The percentage of revenue remaining after costs are deducted",
+    "context": "Used in sales analytics for profitability analysis",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Discount",
+    "zh_term": "折扣",
+    "tier": 2,
+    "definition": "A reduction in the standard price of a product or service offered to a customer",
+    "context": "Used in the Sales module on Quote and Order objects",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Payment",
+    "zh_term": "付款",
+    "tier": 2,
+    "definition": "A monetary transaction made by a customer for products or services",
+    "context": "Used in the Sales module for order and invoice management",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Invoice",
+    "zh_term": "发票",
+    "tier": 2,
+    "definition": "A document issued to a customer requesting payment for products or services delivered",
+    "context": "Used in the Sales module for billing management",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Refund",
+    "zh_term": "退款",
+    "tier": 2,
+    "definition": "A return of payment to a customer for a cancelled order or service issue",
+    "context": "Used in the Sales and Service modules for financial adjustments",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Credit",
+    "zh_term": "信用额度",
+    "tier": 2,
+    "definition": "A monetary allowance granted to a customer for future purchases or as compensation",
+    "context": "Used in the Sales module for customer account management",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Subscription",
+    "zh_term": "订阅",
+    "tier": 2,
+    "definition": "A recurring arrangement where a customer pays periodically for continued access to a product or service",
+    "context": "Used in the Sales module for recurring revenue management",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Trial",
+    "zh_term": "试用",
+    "tier": 2,
+    "definition": "A time-limited free access period for a prospect to evaluate the product or service",
+    "context": "Used in the Sales module for prospect engagement",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Onboarding",
+    "zh_term": "入职引导",
+    "tier": 2,
+    "definition": "The process of guiding a new customer through initial setup and adoption of the product",
+    "context": "Used in the Service module for customer success management",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Retention",
+    "zh_term": "留存",
+    "tier": 2,
+    "definition": "The ability to keep existing customers continuing to use the product or service over time",
+    "context": "Used in analytics for customer loyalty measurement",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Engagement",
+    "zh_term": "互动",
+    "tier": 2,
+    "definition": "The level and frequency of a customer's interaction with the company across all channels",
+    "context": "Used in analytics for measuring customer relationship health",
+    "prohibited": [],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Touchpoint",
+    "zh_term": "触点",
+    "tier": 2,
+    "definition": "Any point of interaction between a customer and the company throughout the customer journey",
+    "context": "Used in analytics for customer journey mapping",
+    "prohibited": ["接触点"],
+    "source": "salesforce_standard"
+  },
+  {
+    "en_term": "Click",
+    "zh_term": "点击",
+    "tier": 3,
+    "definition": "The action of pressing a mouse button or tapping on a UI element",
+    "context": "Used in task documentation to describe user interactions with buttons and links",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Select",
+    "zh_term": "选择",
+    "tier": 3,
+    "definition": "The action of choosing an item from a list, dropdown, or set of options",
+    "context": "Used in task documentation to describe choosing from menus or option lists",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Enter",
+    "zh_term": "输入",
+    "tier": 3,
+    "definition": "The action of typing text or data into a form field",
+    "context": "Used in task documentation to describe filling in text fields",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Navigate",
+    "zh_term": "导航",
+    "tier": 3,
+    "definition": "The action of moving to a different page or section within the CRM application",
+    "context": "Used in task documentation to describe moving between pages or modules",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Search",
+    "zh_term": "搜索",
+    "tier": 3,
+    "definition": "The action of looking for specific records or information using keywords",
+    "context": "Used in task documentation to describe using the search functionality",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Sort",
+    "zh_term": "排序",
+    "tier": 3,
+    "definition": "The action of arranging records in a specific order based on a field value",
+    "context": "Used in task documentation to describe organizing list views",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Filter (verb)",
+    "zh_term": "筛选",
+    "tier": 3,
+    "definition": "The action of narrowing down displayed records based on specified conditions",
+    "context": "Used in task documentation to describe refining list views; as a verb use 筛选, as a noun (the filter object) use 筛选器 (see Tier 1)",
+    "prohibited": ["过滤 (as a UI action verb)"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Refresh",
+    "zh_term": "刷新",
+    "tier": 3,
+    "definition": "The action of reloading the current page or data to display the latest information",
+    "context": "Used in task documentation to describe updating displayed data",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Save",
+    "zh_term": "保存",
+    "tier": 3,
+    "definition": "The action of storing changes made to a record or form",
+    "context": "Used in task documentation and as a button label",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Cancel",
+    "zh_term": "取消",
+    "tier": 3,
+    "definition": "The action of discarding changes and returning to the previous state",
+    "context": "Used in task documentation and as a button label",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Delete",
+    "zh_term": "删除",
+    "tier": 3,
+    "definition": "The action of permanently removing a record or item from the CRM",
+    "context": "Used in task documentation and as a button label",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Edit",
+    "zh_term": "编辑",
+    "tier": 3,
+    "definition": "The action of modifying an existing record or its field values",
+    "context": "Used in task documentation and as a button label",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Create",
+    "zh_term": "创建",
+    "tier": 3,
+    "definition": "The action of making a new record in the CRM",
+    "context": "Used in task documentation and as a button label",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Add",
+    "zh_term": "添加",
+    "tier": 3,
+    "definition": "The action of including a new item to an existing list or record",
+    "context": "Used in task documentation and as a button label",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Remove",
+    "zh_term": "移除",
+    "tier": 3,
+    "definition": "The action of taking an item out of a list or association without permanently deleting it",
+    "context": "Used in task documentation to describe disassociating items",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Update",
+    "zh_term": "更新",
+    "tier": 3,
+    "definition": "The action of changing existing data to reflect new information",
+    "context": "Used in task documentation and system messages",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Submit",
+    "zh_term": "提交",
+    "tier": 3,
+    "definition": "The action of sending a form or record for processing or approval",
+    "context": "Used in task documentation and as a button label",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Approve",
+    "zh_term": "批准",
+    "tier": 3,
+    "definition": "The action of authorizing a submitted request or record",
+    "context": "Used in task documentation for approval workflows",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Reject",
+    "zh_term": "拒绝",
+    "tier": 3,
+    "definition": "The action of declining a submitted request or record",
+    "context": "Used in task documentation for approval workflows",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Assign",
+    "zh_term": "分配",
+    "tier": 3,
+    "definition": "The action of designating a record to a specific user or team for ownership",
+    "context": "Used in task documentation for record management",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Transfer",
+    "zh_term": "转移",
+    "tier": 3,
+    "definition": "The action of moving record ownership from one user or team to another",
+    "context": "Used in task documentation for record management",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Share",
+    "zh_term": "共享",
+    "tier": 3,
+    "definition": "The action of granting other users access to view or edit a record",
+    "context": "Used in task documentation for collaboration features",
+    "prohibited": ["分享 (in UI context)"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Download",
+    "zh_term": "下载",
+    "tier": 3,
+    "definition": "The action of saving a file from the CRM to the user's local device",
+    "context": "Used in task documentation for file and export operations",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Upload",
+    "zh_term": "上传",
+    "tier": 3,
+    "definition": "The action of sending a file from the user's local device to the CRM",
+    "context": "Used in task documentation for file and import operations",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Print",
+    "zh_term": "打印",
+    "tier": 3,
+    "definition": "The action of generating a printable version of a record or report",
+    "context": "Used in task documentation for output operations",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Copy",
+    "zh_term": "复制",
+    "tier": 3,
+    "definition": "The action of duplicating selected content to the clipboard",
+    "context": "Used in task documentation for data manipulation",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Paste",
+    "zh_term": "粘贴",
+    "tier": 3,
+    "definition": "The action of inserting clipboard content into a field or area",
+    "context": "Used in task documentation for data manipulation",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Undo",
+    "zh_term": "撤销",
+    "tier": 3,
+    "definition": "The action of reversing the most recent change or operation",
+    "context": "Used in task documentation for error recovery",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Redo",
+    "zh_term": "重做",
+    "tier": 3,
+    "definition": "The action of reapplying a previously undone change",
+    "context": "Used in task documentation for error recovery",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Expand",
+    "zh_term": "展开",
+    "tier": 3,
+    "definition": "The action of revealing hidden or collapsed content in the UI",
+    "context": "Used in task documentation for navigating collapsible sections",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Collapse",
+    "zh_term": "折叠",
+    "tier": 3,
+    "definition": "The action of hiding content by minimizing a section in the UI",
+    "context": "Used in task documentation for navigating collapsible sections",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Enable",
+    "zh_term": "启用",
+    "tier": 3,
+    "definition": "The action of activating a feature, setting, or option",
+    "context": "Used in task documentation for configuration operations",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Disable",
+    "zh_term": "禁用",
+    "tier": 3,
+    "definition": "The action of deactivating a feature, setting, or option",
+    "context": "Used in task documentation for configuration operations",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Configure",
+    "zh_term": "配置",
+    "tier": 3,
+    "definition": "The action of setting up or adjusting system parameters and options",
+    "context": "Used in task documentation for administration operations",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Customize",
+    "zh_term": "自定义",
+    "tier": 3,
+    "definition": "The action of modifying the CRM interface or behavior to meet specific needs",
+    "context": "Used in task documentation for personalization and administration",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Reset",
+    "zh_term": "重置",
+    "tier": 3,
+    "definition": "The action of restoring settings or data to their default state",
+    "context": "Used in task documentation and as a button label",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Log in",
+    "zh_term": "登录",
+    "tier": 3,
+    "definition": "The action of authenticating and accessing the CRM system with user credentials",
+    "context": "Used in task documentation for system access",
+    "prohibited": ["登陆"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Log out",
+    "zh_term": "退出",
+    "tier": 3,
+    "definition": "The action of ending the current user session and leaving the CRM system",
+    "context": "Used in task documentation for system access",
+    "prohibited": ["注销 (in general UI context)"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Sign up",
+    "zh_term": "注册",
+    "tier": 3,
+    "definition": "The action of creating a new user account in the CRM system",
+    "context": "Used in task documentation for account creation",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Verify",
+    "zh_term": "验证",
+    "tier": 3,
+    "definition": "The action of confirming the accuracy or authenticity of information",
+    "context": "Used in task documentation for data validation and identity confirmation",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Confirm",
+    "zh_term": "确认",
+    "tier": 3,
+    "definition": "The action of acknowledging or approving a proposed action or change",
+    "context": "Used in task documentation and dialog boxes",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Required field",
+    "zh_term": "必填字段",
+    "tier": 3,
+    "definition": "A form field that must be filled in before a record can be saved",
+    "context": "Used in system messages and form validation",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Optional field",
+    "zh_term": "可选字段",
+    "tier": 3,
+    "definition": "A form field that can be left empty when saving a record",
+    "context": "Used in system messages and form descriptions",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Invalid input",
+    "zh_term": "无效输入",
+    "tier": 3,
+    "definition": "Data entered by the user that does not meet the field's validation requirements",
+    "context": "Used in system error messages during form validation",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Session expired",
+    "zh_term": "会话已过期",
+    "tier": 3,
+    "definition": "A system state indicating the user's login session has timed out and requires re-authentication",
+    "context": "Used in system messages when the user needs to log in again",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Permission denied",
+    "zh_term": "权限不足",
+    "tier": 3,
+    "definition": "A system response indicating the user lacks the required access rights for the requested action",
+    "context": "Used in system error messages for access control",
+    "prohibited": ["没有权限"],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Record not found",
+    "zh_term": "记录未找到",
+    "tier": 3,
+    "definition": "A system response indicating the requested CRM record does not exist or has been deleted",
+    "context": "Used in system error messages when accessing records",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Operation successful",
+    "zh_term": "操作成功",
+    "tier": 3,
+    "definition": "A system confirmation that the requested action has been completed without errors",
+    "context": "Used in system success messages after completing actions",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Loading",
+    "zh_term": "加载中",
+    "tier": 3,
+    "definition": "A system state indicating data or a page is being retrieved and prepared for display",
+    "context": "Used in system status messages during data retrieval",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Saving",
+    "zh_term": "保存中",
+    "tier": 3,
+    "definition": "A system state indicating changes are being written to the database",
+    "context": "Used in system status messages during save operations",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Processing",
+    "zh_term": "处理中",
+    "tier": 3,
+    "definition": "A system state indicating a background operation is being executed",
+    "context": "Used in system status messages during complex operations",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Error occurred",
+    "zh_term": "发生错误",
+    "tier": 3,
+    "definition": "A system message indicating an unexpected problem prevented the action from completing",
+    "context": "Used in system error messages for general failures",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Connection failed",
+    "zh_term": "连接失败",
+    "tier": 3,
+    "definition": "A system message indicating the application could not establish a network connection",
+    "context": "Used in system error messages for network issues",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Sync in progress",
+    "zh_term": "同步中",
+    "tier": 3,
+    "definition": "A system state indicating data is being synchronized between the CRM and another system",
+    "context": "Used in system status messages during data synchronization",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Export complete",
+    "zh_term": "导出完成",
+    "tier": 3,
+    "definition": "A system confirmation that the data export operation has finished successfully",
+    "context": "Used in system success messages after export operations",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Import complete",
+    "zh_term": "导入完成",
+    "tier": 3,
+    "definition": "A system confirmation that the data import operation has finished successfully",
+    "context": "Used in system success messages after import operations",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "No results found",
+    "zh_term": "未找到结果",
+    "tier": 3,
+    "definition": "A system message indicating a search or filter returned no matching records",
+    "context": "Used in system messages for empty search results",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Are you sure",
+    "zh_term": "确认操作",
+    "tier": 3,
+    "definition": "A confirmation prompt asking the user to verify they want to proceed with a potentially impactful action",
+    "context": "Used in confirmation dialogs before destructive or irreversible actions",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Changes saved",
+    "zh_term": "更改已保存",
+    "tier": 3,
+    "definition": "A system confirmation that all modifications to the record have been persisted",
+    "context": "Used in system success messages after save operations",
+    "prohibited": [],
+    "source": "product_ui"
+  },
+  {
+    "en_term": "Action cannot be undone",
+    "zh_term": "操作不可撤销",
+    "tier": 3,
+    "definition": "A warning message indicating the action is permanent and cannot be reversed",
+    "context": "Used in confirmation dialogs for irreversible operations like deletion",
+    "prohibited": [],
+    "source": "product_ui"
+  }
+]
